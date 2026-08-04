@@ -1,2 +1,1 @@
-# wwyangy_security-Notes
-Network_eNSP ; OS_windows,linux ; Web_security ;python；Internal network penetration...
+
